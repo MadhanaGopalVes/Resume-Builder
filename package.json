@@ -1,0 +1,34 @@
+{
+  "name": "wrench-wise-resume-intelligence",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test:domain": "tsc -p tsconfig.domain-tests.json && node --test .test-dist/tests/domain.test.js .test-dist/tests/persistence.test.js .test-dist/tests/assessment.test.js .test-dist/tests/resume.test.js .test-dist/tests/job-matching.test.js",
+    "db:start": "supabase start",
+    "db:stop": "supabase stop",
+    "db:lint": "supabase db lint --local",
+    "db:test": "supabase test db"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.120.0",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "16.5.0",
+    "supabase": "3.5.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}
